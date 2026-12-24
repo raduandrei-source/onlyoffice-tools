@@ -34,7 +34,7 @@ Background plugins start by themselves with every document; switch them on or of
 | **Keep Superscript** | Footnote and endnote marks stay superscript when a paragraph style is applied twice. Background. |
 | **Glossary Sync** | Reads the glossary from a Google Sheet (CSV or Apps Script), sorts it in Romanian order, rewrites the glossary section and links the terms in the text. |
 | **Paragraph Numbers** | Shows python-docx paragraph numbers in red in the left margin, fixed when paragraphs are deleted; Hide leaves nothing behind. |
-| **NONcacofon** | A wavy magenta line under Romanian *cacofonii*: *ca / că* before *ca-, co-, cu-* (ca când, că cartea, politică care), the only kind linguists agree on; the disputed ones (că cineva, cu condiția, la la) can be switched on. Drawn on screen only; accepted pairs and names are left alone; a warnings counter next to Word count (cacofonii and misspellings) jumps to the next one. Background. |
+| **NONcacofon** | A wavy magenta line under Romanian *cacofonii*: *ca / că* before *ca-, că-, câ-* (ca când, că cartea, depășească capacitatea), the "ca-ca" sound linguists agree on; the disputed ones (ca copil, că cineva, cu condiția, la la) can be switched on. Drawn on screen only; accepted pairs and names are left alone; a warnings counter next to Word count (cacofonii and misspellings) jumps to the next one. Background. |
 
 ### Presentations
 
