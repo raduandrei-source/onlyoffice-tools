@@ -27,7 +27,7 @@ Background plugins start by themselves with every document; switch them on or of
 |---|---|
 | **Where Was I** | Remembers where you last edited each file and offers to take you back there. Alt+← / Alt+→ go back and forward after a jump (a link, the table of contents, a search). Background. [Own page](https://github.com/raduandrei-source/where-was-i) |
 | **Book View** | View → Book view: two pages side by side like an open book, page 1 alone on the right, then 2\|3, 4\|5… Only the view changes. |
-| **MORE STYLES** | A sidebar for paragraph styles: edit, update a style from the paragraph at the cursor (ruler indents included), list and delete, find the text in a paragraph or character style and convert it, chapter numbers set by the Heading styles. The panel follows style changes made in the editor. |
+| **MORE STYLES** | A sidebar for paragraph styles: edit (font, indents, spacing, keep with next), update a style from the paragraph at the cursor (ruler indents included), list and delete, find the text in a paragraph or character style and convert it, chapter numbers set by the Heading styles. The panel follows style changes made in the editor. |
 | **ImageStyle** | A dropped image becomes a figure with a numbered caption (SEQ field) at a set width; list of figures; Enhance and upscaling of pictures; resolution check; an image folder for editing pictures elsewhere. |
 | **LinkFormat** | Formats every hyperlink at once: bold, italic, underline, colour, highlight, font, size; one-click looks. |
 | **Comment Filter** | Filters comments by words, status and author; list with jump; resolves all comments of one author; deletes the filtered ones, after asking. One Ctrl+Z. |
